@@ -6,7 +6,25 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		524F1500300B138C008C28D1 /* BulkEditItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 524F14FF300B138C008C28D1 /* BulkEditItemsView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
+		524F1512300B267E008C28D1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5298EE9E2FFD95EB00199CD8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 524F1504300B267C008C28D1;
+			remoteInfo = packedMac;
+		};
+		524F151C300B267E008C28D1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5298EE9E2FFD95EB00199CD8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 524F1504300B267C008C28D1;
+			remoteInfo = packedMac;
+		};
 		5298EEB42FFD95EE00199CD8 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 5298EE9E2FFD95EB00199CD8 /* Project object */;
@@ -24,12 +42,31 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		524F14FF300B138C008C28D1 /* BulkEditItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulkEditItemsView.swift; sourceTree = "<group>"; };
+		524F1505300B267C008C28D1 /* packedMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = packedMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		524F1511300B267E008C28D1 /* packedMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = packedMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		524F151B300B267E008C28D1 /* packedMacUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = packedMacUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5298EEA62FFD95EB00199CD8 /* Packed.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Packed.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5298EEB32FFD95EE00199CD8 /* PackedTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PackedTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5298EEBD2FFD95EE00199CD8 /* PackedUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PackedUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		524F1506300B267C008C28D1 /* packedMac */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = packedMac;
+			sourceTree = "<group>";
+		};
+		524F1514300B267E008C28D1 /* packedMacTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = packedMacTests;
+			sourceTree = "<group>";
+		};
+		524F151E300B267E008C28D1 /* packedMacUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = packedMacUITests;
+			sourceTree = "<group>";
+		};
 		5298EEA82FFD95EB00199CD8 /* Packed */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Packed;
@@ -48,6 +85,27 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		524F1502300B267C008C28D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		524F150E300B267E008C28D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		524F1518300B267E008C28D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		5298EEA32FFD95EB00199CD8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -78,7 +136,11 @@
 				5298EEA82FFD95EB00199CD8 /* Packed */,
 				5298EEB62FFD95EE00199CD8 /* PackedTests */,
 				5298EEC02FFD95EE00199CD8 /* PackedUITests */,
+				524F1506300B267C008C28D1 /* packedMac */,
+				524F1514300B267E008C28D1 /* packedMacTests */,
+				524F151E300B267E008C28D1 /* packedMacUITests */,
 				5298EEA72FFD95EB00199CD8 /* Products */,
+				524F14FF300B138C008C28D1 /* BulkEditItemsView.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -88,6 +150,9 @@
 				5298EEA62FFD95EB00199CD8 /* Packed.app */,
 				5298EEB32FFD95EE00199CD8 /* PackedTests.xctest */,
 				5298EEBD2FFD95EE00199CD8 /* PackedUITests.xctest */,
+				524F1505300B267C008C28D1 /* packedMac.app */,
+				524F1511300B267E008C28D1 /* packedMacTests.xctest */,
+				524F151B300B267E008C28D1 /* packedMacUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,6 +160,74 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		524F1504300B267C008C28D1 /* packedMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 524F1523300B267E008C28D1 /* Build configuration list for PBXNativeTarget "packedMac" */;
+			buildPhases = (
+				524F1501300B267C008C28D1 /* Sources */,
+				524F1502300B267C008C28D1 /* Frameworks */,
+				524F1503300B267C008C28D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				524F1506300B267C008C28D1 /* packedMac */,
+			);
+			name = packedMac;
+			packageProductDependencies = (
+			);
+			productName = packedMac;
+			productReference = 524F1505300B267C008C28D1 /* packedMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		524F1510300B267E008C28D1 /* packedMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 524F1526300B267E008C28D1 /* Build configuration list for PBXNativeTarget "packedMacTests" */;
+			buildPhases = (
+				524F150D300B267E008C28D1 /* Sources */,
+				524F150E300B267E008C28D1 /* Frameworks */,
+				524F150F300B267E008C28D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				524F1513300B267E008C28D1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				524F1514300B267E008C28D1 /* packedMacTests */,
+			);
+			name = packedMacTests;
+			packageProductDependencies = (
+			);
+			productName = packedMacTests;
+			productReference = 524F1511300B267E008C28D1 /* packedMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		524F151A300B267E008C28D1 /* packedMacUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 524F1529300B267E008C28D1 /* Build configuration list for PBXNativeTarget "packedMacUITests" */;
+			buildPhases = (
+				524F1517300B267E008C28D1 /* Sources */,
+				524F1518300B267E008C28D1 /* Frameworks */,
+				524F1519300B267E008C28D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				524F151D300B267E008C28D1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				524F151E300B267E008C28D1 /* packedMacUITests */,
+			);
+			name = packedMacUITests;
+			packageProductDependencies = (
+			);
+			productName = packedMacUITests;
+			productReference = 524F151B300B267E008C28D1 /* packedMacUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		5298EEA52FFD95EB00199CD8 /* Packed */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 5298EEC72FFD95EE00199CD8 /* Build configuration list for PBXNativeTarget "Packed" */;
@@ -170,9 +303,20 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2630;
+				LastSwiftUpdateCheck = 2660;
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
+					524F1504300B267C008C28D1 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					524F1510300B267E008C28D1 = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 524F1504300B267C008C28D1;
+					};
+					524F151A300B267E008C28D1 = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 524F1504300B267C008C28D1;
+					};
 					5298EEA52FFD95EB00199CD8 = {
 						CreatedOnToolsVersion = 26.3;
 					};
@@ -203,11 +347,35 @@
 				5298EEA52FFD95EB00199CD8 /* Packed */,
 				5298EEB22FFD95EE00199CD8 /* PackedTests */,
 				5298EEBC2FFD95EE00199CD8 /* PackedUITests */,
+				524F1504300B267C008C28D1 /* packedMac */,
+				524F1510300B267E008C28D1 /* packedMacTests */,
+				524F151A300B267E008C28D1 /* packedMacUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		524F1503300B267C008C28D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		524F150F300B267E008C28D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		524F1519300B267E008C28D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		5298EEA42FFD95EB00199CD8 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -232,10 +400,32 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		524F1501300B267C008C28D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		524F150D300B267E008C28D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		524F1517300B267E008C28D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		5298EEA22FFD95EB00199CD8 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				524F1500300B138C008C28D1 /* BulkEditItemsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +446,16 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		524F1513300B267E008C28D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 524F1504300B267C008C28D1 /* packedMac */;
+			targetProxy = 524F1512300B267E008C28D1 /* PBXContainerItemProxy */;
+		};
+		524F151D300B267E008C28D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 524F1504300B267C008C28D1 /* packedMac */;
+			targetProxy = 524F151C300B267E008C28D1 /* PBXContainerItemProxy */;
+		};
 		5298EEB52FFD95EE00199CD8 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 5298EEA52FFD95EB00199CD8 /* Packed */;
@@ -269,6 +469,160 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		524F1524300B267E008C28D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D2R52J623X;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wendy.rooms.packedMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		524F1525300B267E008C28D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D2R52J623X;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wendy.rooms.packedMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		524F1527300B267E008C28D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D2R52J623X;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wendy.rooms.packedMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/packedMac.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/packedMac";
+			};
+			name = Debug;
+		};
+		524F1528300B267E008C28D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D2R52J623X;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wendy.rooms.packedMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/packedMac.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/packedMac";
+			};
+			name = Release;
+		};
+		524F152A300B267E008C28D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D2R52J623X;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wendy.rooms.packedMacUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = packedMac;
+			};
+			name = Debug;
+		};
+		524F152B300B267E008C28D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D2R52J623X;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wendy.rooms.packedMacUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = packedMac;
+			};
+			name = Release;
+		};
 		5298EEC52FFD95EE00199CD8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -395,11 +749,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Packed/Packed.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = D2R52J623X;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "take item photos for your inventory";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Packed uses your microphone to let you log items by voice.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Packed uses speech recognition to turn what you say into inventory items.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -427,11 +785,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Packed/Packed.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = D2R52J623X;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "take item photos for your inventory";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Packed uses your microphone to let you log items by voice.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Packed uses speech recognition to turn what you say into inventory items.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -541,6 +903,33 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		524F1523300B267E008C28D1 /* Build configuration list for PBXNativeTarget "packedMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				524F1524300B267E008C28D1 /* Debug */,
+				524F1525300B267E008C28D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		524F1526300B267E008C28D1 /* Build configuration list for PBXNativeTarget "packedMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				524F1527300B267E008C28D1 /* Debug */,
+				524F1528300B267E008C28D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		524F1529300B267E008C28D1 /* Build configuration list for PBXNativeTarget "packedMacUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				524F152A300B267E008C28D1 /* Debug */,
+				524F152B300B267E008C28D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		5298EEA12FFD95EB00199CD8 /* Build configuration list for PBXProject "Packed" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
